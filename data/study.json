@@ -1,0 +1,42 @@
+{
+  "semester": "2026 秋",
+  "courses": [
+    {
+      "id": "math-analysis",
+      "name": "工科数学分析",
+      "kind": "专业核心",
+      "status": "进行中",
+      "progress": null,
+      "next": "",
+      "note": "课内主线，按期中/期末推进"
+    },
+    {
+      "id": "linear-algebra",
+      "name": "线性代数",
+      "kind": "专业核心",
+      "status": "进行中",
+      "progress": null,
+      "next": "",
+      "note": ""
+    },
+    {
+      "id": "intro-programming",
+      "name": "计算机程序导论",
+      "kind": "专业核心",
+      "status": "进行中",
+      "progress": null,
+      "next": "",
+      "note": "课内只讲 C，先跟课内打牢，其他方向以后再加"
+    },
+    {
+      "id": "embedded-mcu",
+      "name": "嵌入式单片机",
+      "kind": "硬件 / 社团",
+      "status": "未开工",
+      "progress": 0,
+      "next": "先自学基础，为社团纳新和比赛做准备",
+      "note": "目标是进社团打比赛"
+    }
+  ],
+  "log": []
+}

@@ -1,0 +1,9 @@
+{
+  "dimensions": [
+    { "key": "study", "label": "学习" },
+    { "key": "fitness", "label": "健身" },
+    { "key": "build", "label": "工程" },
+    { "key": "think", "label": "思考" }
+  ],
+  "entries": []
+}

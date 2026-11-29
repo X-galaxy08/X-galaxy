@@ -1,0 +1,18 @@
+{
+  "heightCm": 185,
+  "weightTargetKg": null,
+  "targets": {
+    "proteinG": 140,
+    "kcal": null,
+    "workoutsPerWeek": null
+  },
+  "weights": [
+    { "date": "2026-11-15", "kg": 93.0, "note": "起点" },
+    { "date": "2026-11-29", "kg": 89.5, "note": "" }
+  ],
+  "workouts": [],
+  "notes": [
+    "食堂蛋白质来源有限，主要靠卤蛋 + 豆腐，油大的过水。",
+    "鸡胸一包只有 10g 蛋白，别把它当主力来源。"
+  ]
+}

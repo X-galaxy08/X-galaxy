@@ -1,0 +1,14 @@
+{
+  "projects": [
+    {
+      "id": "suckers",
+      "name": "飒客 SUCKERS 团队站",
+      "role": "前端 / 部署",
+      "status": "进行中",
+      "stack": ["静态 HTML/CSS/JS", "Node"],
+      "summary": "四人团队站，静态页 + Node 服务，push 即部署。",
+      "links": []
+    }
+  ],
+  "log": []
+}
