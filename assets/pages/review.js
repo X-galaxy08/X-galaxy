@@ -28,7 +28,7 @@
 
       if (!weeks.length) {
         html += '<div class="card"><div class="empty">' +
-          '还没有周复盘。到周日让 agent 起一份，写进 <code>data/reviews.json</code>。' +
+          '暂无模拟周复盘。' +
           '</div></div>';
         view.innerHTML = html;
         return;

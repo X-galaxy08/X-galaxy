@@ -1,42 +1,32 @@
 {
-  "semester": "2026 秋",
+  "demo": true,
+  "semester": "模拟秋季",
   "courses": [
     {
-      "id": "math-analysis",
-      "name": "工科数学分析",
-      "kind": "专业核心",
+      "id": "demo-color",
+      "name": "视觉原型基础",
+      "kind": "示例选修",
       "status": "进行中",
-      "progress": null,
-      "next": "",
-      "note": "课内主线，按期中/期末推进"
+      "progress": 45,
+      "next": "将版式草图转换成界面",
+      "note": "仅为模拟课程"
     },
     {
-      "id": "linear-algebra",
-      "name": "线性代数",
-      "kind": "专业核心",
-      "status": "进行中",
-      "progress": null,
-      "next": "",
-      "note": ""
-    },
-    {
-      "id": "intro-programming",
-      "name": "计算机程序导论",
-      "kind": "专业核心",
-      "status": "进行中",
-      "progress": null,
-      "next": "",
-      "note": "课内只讲 C，先跟课内打牢，其他方向以后再加"
-    },
-    {
-      "id": "embedded-mcu",
-      "name": "嵌入式单片机",
-      "kind": "硬件 / 社团",
+      "id": "demo-signal",
+      "name": "创意信号入门",
+      "kind": "示例实验",
       "status": "未开工",
-      "progress": 0,
-      "next": "先自学基础，为社团纳新和比赛做准备",
-      "note": "目标是进社团打比赛"
+      "progress": null,
+      "next": "阅读虚构实验任务",
+      "note": ""
     }
   ],
-  "log": []
+  "log": [
+    {
+      "date": "2026-11-28",
+      "course": "视觉原型基础",
+      "title": "比较两种页面网格",
+      "body": "演示如何记录课程练习与设计选择。"
+    }
+  ]
 }

@@ -1,9 +1,45 @@
 {
+  "demo": true,
   "dimensions": [
-    { "key": "study", "label": "学习" },
-    { "key": "fitness", "label": "健身" },
-    { "key": "build", "label": "工程" },
-    { "key": "think", "label": "思考" }
+    {
+      "key": "study",
+      "label": "学习"
+    },
+    {
+      "key": "fitness",
+      "label": "健身"
+    },
+    {
+      "key": "engineering",
+      "label": "工程"
+    },
+    {
+      "key": "thinking",
+      "label": "思考"
+    }
   ],
-  "entries": []
+  "entries": [
+    {
+      "date": "2026-11-26",
+      "items": [
+        "study"
+      ],
+      "note": "模拟打卡"
+    },
+    {
+      "date": "2026-11-28",
+      "items": [
+        "fitness",
+        "engineering"
+      ],
+      "note": "模拟打卡"
+    },
+    {
+      "date": "2026-11-29",
+      "items": [
+        "thinking"
+      ],
+      "note": "模拟打卡"
+    }
+  ]
 }

@@ -11,12 +11,10 @@
       P.loadOptional('data/engineering.json'),
       P.loadOptional('data/thinking.json'),
       P.loadOptional('data/checkin.json'),
-      P.loadOptional('data/reviews.json'),
-      P.loadOptional('private/local.json')
+      P.loadOptional('data/reviews.json')
     ]).then(function (r) {
       var fit = r[0] || {}, study = r[1] || {}, eng = r[2] || {};
       var think = r[3] || {}, checkin = r[4] || {}, reviews = r[5] || {};
-      var priv = r[6];
 
       var weights = (fit.weights || []).slice().sort(function (a, b) {
         return a.date < b.date ? -1 : 1;
@@ -118,7 +116,7 @@
                 weights.map(function (w) { return { x: w.date, y: w.kg }; }),
                 { height: 190, color: '#3ddc84' }
               )
-            : '<div class="empty">还没有体重记录，让 agent 往 <code>data/fitness.json</code> 里加一条。</div>') +
+            : '<div class="empty">暂无模拟体重记录。</div>') +
         '</div>';
 
       html +=
@@ -162,28 +160,12 @@
             '<span class="chip dim">' + e(latestWeek.range || '') + '</span></div>' +
           '<p class="small muted mt-8">' + e(latestWeek.summary || '') + '</p>';
       } else {
-        html += '<div class="empty">还没有周复盘。每周日让 agent 起一份。</div>';
+        html += '<div class="empty">暂无模拟周复盘。</div>';
       }
       html += '<div class="mt-14"><a href="review.html" class="small">复盘归档 →</a></div>';
       html += '</div>';
 
       html += '</div></div>';
-
-      /* 本机私密区 */
-      if (priv) {
-        html += '<div class="section"><div class="grid"><div class="card col-12 private-card">' +
-          '<div class="card-label">本机私密区 · 只在这台电脑可见</div>';
-        if (priv.headline) html += '<p class="small">' + e(priv.headline) + '</p>';
-        var pn = priv.notes || [];
-        if (pn.length) {
-          html += '<div class="rows mt-8">' + pn.map(function (n) {
-            return '<div class="row"><div class="row-main"><div class="row-sub">' +
-              e(n.text) + '</div></div><span class="row-num">' +
-              P.shortDate(n.date) + '</span></div>';
-          }).join('') + '</div>';
-        }
-        html += '</div></div></div>';
-      }
 
       view.innerHTML = html;
     });

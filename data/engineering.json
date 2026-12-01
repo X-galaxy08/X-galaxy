@@ -1,14 +1,30 @@
 {
+  "demo": true,
   "projects": [
     {
-      "id": "suckers",
-      "name": "飒客 SUCKERS 团队站",
-      "role": "前端 / 部署",
+      "id": "demo-paper-orbit",
+      "name": "纸轨展览目录",
+      "role": "示例交互设计",
       "status": "进行中",
-      "stack": ["静态 HTML/CSS/JS", "Node"],
-      "summary": "四人团队站，静态页 + Node 服务，push 即部署。",
-      "links": []
+      "stack": [
+        "HTML",
+        "CSS"
+      ],
+      "summary": "用于演示卡片和项目日志的虚构展览目录。",
+      "links": [
+        {
+          "label": "示例链接",
+          "url": "https://example.com/"
+        }
+      ]
     }
   ],
-  "log": []
+  "log": [
+    {
+      "date": "2026-11-28",
+      "project": "demo-paper-orbit",
+      "title": "完成示例卡片排列",
+      "body": "使用合成样例验证列表与详情之间的跳转。"
+    }
+  ]
 }

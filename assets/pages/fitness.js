@@ -24,7 +24,7 @@
 
       var html = '<div class="page-head">' +
         '<h1>健身</h1>' +
-        '<p>目标是减脂。体重按天记，训练按次记，蛋白按天对目标。</p>' +
+        '<p>用模拟数据展示体重趋势、训练记录与目标。</p>' +
         '</div>';
 
       /* KPI */
@@ -65,8 +65,7 @@
         (weights.length
           ? P.lineChart(weights.map(function (w) { return { x: w.date, y: w.kg }; }),
               { height: 230, color: '#3ddc84' })
-          : '<div class="empty">还没有体重记录。往 data/fitness.json 的 weights 里加一条：' +
-            '{"date":"2026-11-30","kg":89.2}</div>') +
+          : '<div class="empty">暂无模拟体重记录。</div>') +
         '</div></div>';
 
       /* 目标 + 备注 */
@@ -110,8 +109,7 @@
         }).join('') + '</div></div>';
       } else {
         html += '<div class="card"><div class="empty">' +
-          '还没有训练记录。往 data/fitness.json 的 workouts 里加：' +
-          '<span class="mono">{"date":"2026-11-30","title":"胸 + 三头","body":"卧推 4×8 @40kg"}</span>' +
+          '暂无模拟训练记录。' +
           '</div></div>';
       }
       html += '</div>';

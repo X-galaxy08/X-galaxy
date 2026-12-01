@@ -460,14 +460,6 @@ a:hover { text-decoration: underline; }
   border-radius: 4px;
 }
 
-/* ---------- 本机私密区 ---------- */
-
-.private-card {
-  border-color: rgba(255, 122, 182, 0.28);
-  background: linear-gradient(180deg, rgba(255, 122, 182, 0.05), var(--card));
-}
-.private-card .card-label { color: var(--pink); }
-
 /* ---------- 杂项 ---------- */
 
 .mono { font-family: var(--mono); }

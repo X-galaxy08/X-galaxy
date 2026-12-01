@@ -1,10 +1,11 @@
 {
-  "name": "X Galaxy",
-  "handle": "X-galaxy08",
-  "school": "北京邮电大学",
-  "major": "电子信息",
-  "stage": "大一 · 2026 秋",
-  "headline": "把生活拆成可量化的维度，让 agent 帮我加速。",
-  "focus": "课内先打牢，健身在减脂，工程跟着项目走，其余时间留给思考。",
-  "updated": "2026-11-29"
+  "demo": true,
+  "name": "X Galaxy Demo",
+  "handle": "demo-orbit",
+  "school": "虚构 · 晨轨学院",
+  "major": "示例方向 · 创意计算",
+  "stage": "演示学期",
+  "headline": "X Galaxy 个人面板 · 模拟演示",
+  "focus": "探索课程、训练和项目记录如何汇总到同一个工作台。",
+  "updated": "2026-11-28"
 }

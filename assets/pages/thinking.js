@@ -60,8 +60,7 @@
 
       html += '<div class="section"><div class="card flat"><div class="card-label">怎么往里加</div>' +
         '<p class="small muted" style="margin:0">' +
-        '跟 agent 说「记一条思考：主题 / 标题 / 正文」，它就会往 ' +
-        '<code>data/thinking.json</code> 里追加，然后 push。' +
+        '暂无模拟思考记录。' +
         '</p></div></div>';
 
       view.innerHTML = html;

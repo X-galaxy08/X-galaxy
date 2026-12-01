@@ -27,9 +27,15 @@
   }
 
   function loadJSON(path) {
+    if (!/^data\/(profile|study|fitness|engineering|thinking|checkin|reviews)\.json$/.test(path)) {
+      return Promise.reject(new Error('仅可读取公开模拟数据'));
+    }
     return fetch(path, { cache: 'no-store' }).then(function (r) {
       if (!r.ok) throw new Error(path + ' → HTTP ' + r.status);
       return r.json();
+    }).then(function (data) {
+      if (!data || data.demo !== true) throw new Error('缺少模拟数据标记');
+      return data;
     });
   }
 
@@ -91,7 +97,7 @@
     var foot = document.createElement('footer');
     foot.className = 'foot';
     foot.innerHTML =
-      '<span>数据源 <code>data/*.json</code> · 页面零依赖 · 由 agent 维护</span>' +
+      '<span>公开 Demo · 本站各页均使用虚构模拟数据</span>' +
       '<span class="mono">X Galaxy Panel</span>';
     var wrap = document.querySelector('.wrap');
     if (wrap) wrap.appendChild(foot);
@@ -268,7 +274,7 @@
     view.innerHTML =
       '<div class="empty" style="margin-top:40px">' +
         '这页没渲染出来：<span class="mono">' + esc(e && e.message || e) + '</span><br>' +
-        '如果是直接双击打开 html，请改用 <span class="mono">node tools/serve.mjs</span> 起本地服务。' +
+        '请使用浏览器访问静态网站地址。' +
       '</div>';
     if (window.console) console.error(e);
   }

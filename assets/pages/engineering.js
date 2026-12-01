@@ -70,8 +70,7 @@
         }).join('') + '</div></div>';
       } else {
         html += '<div class="card"><div class="empty">' +
-          '日志还空着。以后做完一段就让 agent 往 <code>data/engineering.json</code> 的 ' +
-          '<code>log</code> 里记一条（做了什么 / 卡在哪 / 下一步）。' +
+          '暂无模拟实践日志。' +
           '</div></div>';
       }
       html += '</div>';
