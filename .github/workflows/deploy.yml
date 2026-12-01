@@ -1,0 +1,44 @@
+name: Publish X-Galaxy Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: x-galaxy-pages
+  cancel-in-progress: false
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select static artifact
+        run: |
+          set -euo pipefail
+          test -f index.html
+          test -d assets
+          if find assets -mindepth 1 ! -type f | grep -q .; then exit 1; fi
+          if find assets -type f ! \( -name '*.js' -o -name '*.css' \) | grep -q .; then exit 1; fi
+          test ! -L index.html
+          mkdir "${RUNNER_TEMP}/site"
+          cp index.html "${RUNNER_TEMP}/site/"
+          cp -R assets "${RUNNER_TEMP}/site/"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/site
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v4
